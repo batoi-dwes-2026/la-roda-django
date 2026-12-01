@@ -1,0 +1,5 @@
+S’ha completat l’intercanvi del servici «{{ titol }}».
+
+Els tokens ja s’han transferit a la persona que l’oferix.
+
+La Roda · Banc del Temps

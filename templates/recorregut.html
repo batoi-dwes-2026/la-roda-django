@@ -1,0 +1,3 @@
+{% extends 'base.html' %}
+{% block title %}Recorregut · La Roda{% endblock %}
+{% block content %}<section class="hero"><p class="etiqueta">Petició → resposta</p><h1>Hola, {{ nom }}!</h1><p>La URL arriba a una vista Django, les regles de negoci treballen amb els models i la plantilla renderitza la resposta HTML.</p><p>URLconf → vista → formulari / servici → ORM → plantilla.</p><a class="boto" href="{% url 'cataleg' %}">Tornar al catàleg</a></section>{% endblock %}

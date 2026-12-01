@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+MYSQL_PWD="$MYSQL_ROOT_PASSWORD" mysql --user=root <<EOSQL
+CREATE DATABASE IF NOT EXISTS testing CHARACTER SET utf8mb4;
+GRANT ALL PRIVILEGES ON testing.* TO '${MYSQL_USER}'@'%';
+EOSQL
