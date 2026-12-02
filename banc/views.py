@@ -5,6 +5,7 @@ from django.core.exceptions import PermissionDenied
 from django.db import transaction
 from django.db.models import Exists, OuterRef, Q
 from django.shortcuts import get_object_or_404, redirect, render
+from django.utils.translation import get_language, gettext as _
 from django.views.decorators.http import require_GET, require_POST, require_http_methods
 
 from .forms import LoginForm, ServeiForm, TEXTOS
@@ -37,17 +38,10 @@ def cataleg(request):
     return render(request, "cataleg.html", {"serveis": serveis, "intercanvis": intercanvis})
 
 
-def idioma_alta(request):
-    idioma = request.GET.get("lang")
-    if idioma in TEXTOS:
-        request.session["idioma_servei"] = idioma
-    return request.session.get("idioma_servei", "ca")
-
-
 @login_required
 @require_http_methods(["GET", "POST"])
 def servei_nou(request):
-    idioma = idioma_alta(request)
+    idioma = get_language()
     form = ServeiForm(request.POST if request.method == "POST" else None, idioma=idioma)
     if request.method == "POST" and form.is_valid():
         servei = form.save(commit=False)
@@ -72,14 +66,14 @@ def servei_editar(request, pk):
     servei = get_object_or_404(Servei.objects.select_for_update(), pk=pk)
     if servei.oferent_id != request.user.pk:
         raise PermissionDenied
-    form = ServeiForm(request.POST if request.method == "POST" else None, instance=servei)
+    form = ServeiForm(request.POST if request.method == "POST" else None, instance=servei, idioma=get_language())
     if request.method == "POST" and form.is_valid():
         servei = form.save(commit=False)
         servei.cost_tokens = calcular_cost(servei.duracio_minuts)
         servei.save()
-        messages.success(request, "El servici s’ha actualitzat correctament.")
+        messages.success(request, _("El servici s’ha actualitzat correctament."))
         return redirect("cataleg")
-    return render(request, "servei_form.html", {"form": form, "idioma": "ca", "textos": TEXTOS["ca"], "editant": True})
+    return render(request, "servei_form.html", {"form": form, "idioma": get_language(), "textos": TEXTOS[get_language()], "editant": True})
 
 
 @login_required
@@ -88,7 +82,7 @@ def servei_eliminar(request, pk):
     get_object_or_404(Servei, pk=pk)
     try:
         eliminar(pk, request.user.pk)
-        messages.success(request, "El servici s’ha eliminat correctament.")
+        messages.success(request, _("El servici s’ha eliminat correctament."))
     except ErrorDomini as error:
         messages.error(request, str(error))
     return redirect("cataleg")
@@ -100,7 +94,7 @@ def intercanvi_nou(request, pk):
     get_object_or_404(Servei, pk=pk)
     try:
         sollicitar(pk, request.user.pk)
-        messages.success(request, "La sol·licitud ha quedat pendent.")
+        messages.success(request, _("La sol·licitud ha quedat pendent."))
     except ErrorDomini as error:
         messages.error(request, str(error))
     return redirect("cataleg")
@@ -112,7 +106,7 @@ def intercanvi_completar(request, pk):
     get_object_or_404(Intercanvi, pk=pk)
     try:
         completar(pk, request.user.pk)
-        messages.success(request, "L’intercanvi s’ha completat correctament.")
+        messages.success(request, _("L’intercanvi s’ha completat correctament."))
     except ErrorDomini as error:
         messages.error(request, str(error))
     return redirect("cataleg")

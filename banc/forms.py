@@ -1,4 +1,5 @@
 from django import forms
+from django.utils.translation import get_language, gettext_lazy as _
 from django.contrib.auth.forms import AuthenticationForm
 
 from .models import Servei
@@ -44,10 +45,10 @@ TEXTOS = {
 
 
 class LoginForm(AuthenticationForm):
-    username = forms.EmailField(label="Correu", widget=forms.EmailInput(attrs={"autocomplete": "email"}))
-    password = forms.CharField(label="Contrasenya", strip=False, widget=forms.PasswordInput(attrs={"autocomplete": "current-password"}))
-    remember = forms.BooleanField(label="Recorda’m", required=False)
-    error_messages = {"invalid_login": "El correu o la contrasenya no són correctes.", "inactive": "El compte no està actiu."}
+    username = forms.EmailField(label=_("Correu"), widget=forms.EmailInput(attrs={"autocomplete": "email"}))
+    password = forms.CharField(label=_("Contrasenya"), strip=False, widget=forms.PasswordInput(attrs={"autocomplete": "current-password"}))
+    remember = forms.BooleanField(label=_("Recorda’m"), required=False)
+    error_messages = {"invalid_login": _("El correu o la contrasenya no són correctes."), "inactive": _("El compte no està actiu.")}
 
 
 class ServeiForm(forms.ModelForm):
@@ -59,9 +60,9 @@ class ServeiForm(forms.ModelForm):
         model = Servei
         fields = ["titol", "descripcio", "categoria", "duracio_minuts"]
 
-    def __init__(self, *args, idioma="ca", **kwargs):
+    def __init__(self, *args, idioma=None, **kwargs):
         super().__init__(*args, **kwargs)
-        self.textos = TEXTOS[idioma]
+        self.textos = TEXTOS[idioma or get_language()]
         for i, field in enumerate(self.fields.values()):
             field.label = self.textos["labels"][i]
             field.error_messages["required"] = self.textos["required"][i]

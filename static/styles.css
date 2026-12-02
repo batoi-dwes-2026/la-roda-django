@@ -59,3 +59,7 @@ footer { padding: 2rem 0; border-top: 1px solid #d8d2c4; color: #60736b; }
     .capcalera { align-items: start; flex-direction: column; }
     .seccio-formulari { grid-template-columns: 1fr; }
 }
+
+.selector-idioma { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 0; }
+.selector-idioma select, .selector-idioma button { font: inherit; padding: .35rem .5rem; border: 1px solid currentColor; border-radius: .35rem; color: inherit; background: #fffdf8; }
+.selector-idioma button { cursor: pointer; }

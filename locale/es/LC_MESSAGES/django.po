@@ -1,0 +1,633 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: La Roda\n"
+"PO-Revision-Date: 2026-12-02 12:00+0100\n"
+"Last-Translator: La Roda\n"
+"Language-Team: Castellano\n"
+"MIME-Version: 1.0\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "01 · Compartix"
+msgstr "01 · Comparte"
+
+msgid "02 · Connecta"
+msgstr "02 · Conecta"
+
+msgid "03 · Completa"
+msgstr "03 · Completa"
+
+msgid "3 habilitats"
+msgstr "3 habilidades"
+
+msgid "Abast d’R3"
+msgstr "Alcance de R3"
+
+msgid "Accés de membres"
+msgstr "Acceso de miembros"
+
+msgid "Arquitectura"
+msgstr "Arquitectura"
+
+msgid "Arrencada, producte i recorregut"
+msgstr "Arranque, producto y recorrido"
+
+msgid "Artesania"
+msgstr "Artesanía"
+
+msgid "Banc del Temps"
+msgstr "Banco del Tiempo"
+
+msgid "Benestar"
+msgstr "Bienestar"
+
+msgid "Blade transforma les dades en HTML."
+msgstr "Blade transforma los datos en HTML."
+
+msgid "Cada servici dura entre 15 i 240 minuts, en blocs de 15 minuts."
+msgstr "Cada servicio dura entre 15 y 240 minutos, en bloques de 15 minutos."
+
+msgid "Cada zona es convertix en un microrepte"
+msgstr "Cada zona se convierte en un microrreto"
+
+msgid "Canviar idioma"
+msgstr "Cambiar idioma"
+
+msgid "Catàleg"
+msgstr "Catálogo"
+
+msgid "Catàleg de servicis"
+msgstr "Catálogo de servicios"
+
+msgid "Catàleg · La Roda"
+msgstr "Catálogo · La Roda"
+
+msgid "Cicle complet de l’intercanvi"
+msgstr "Ciclo completo del intercambio"
+
+msgid "Com funciona?"
+msgstr "¿Cómo funciona?"
+
+msgid "Compartim temps,"
+msgstr "Compartimos tiempo,"
+
+msgid "Comunitat"
+msgstr "Comunidad"
+
+msgid "Contrasenya"
+msgstr "Contraseña"
+
+msgid "Controlador"
+msgstr "Controlador"
+
+msgid "Controlador:"
+msgstr "Controlador:"
+
+msgid "Conversa en anglés"
+msgstr "Conversación en inglés"
+
+msgid "Correu"
+msgstr "Correo"
+
+msgid "Correu electrònic"
+msgstr "Correo electrónico"
+
+msgid "De PHP a Laravel"
+msgstr "De PHP a Laravel"
+
+msgid "De PHP base a framework"
+msgstr "De PHP base a framework"
+
+msgid "Descobrir les habilitats"
+msgstr "Descubrir las habilidades"
+
+msgid "Domini i dades"
+msgstr "Dominio y datos"
+
+msgid "Dos fluxos, un producte"
+msgstr "Dos flujos, un producto"
+
+msgid "Duració"
+msgstr "Duración"
+
+msgid "D’on venim: La Roda en PHP"
+msgstr "De dónde venimos: La Roda en PHP"
+
+msgid "Edita"
+msgstr "Edita"
+
+msgid "Editar"
+msgstr "Editar"
+
+msgid "Editar servici"
+msgstr "Editar servicio"
+
+msgid "Editar un servici · La Roda"
+msgstr "Editar un servicio · La Roda"
+
+msgid "El compte no està actiu."
+msgstr "La cuenta no está activa."
+
+msgid "El correu o la contrasenya no són correctes."
+msgstr "El correo o la contraseña no son correctos."
+
+msgid "El mateix producte, responsabilitats més clares"
+msgstr "El mismo producto, responsabilidades más claras"
+
+msgid "El producte"
+msgstr "El producto"
+
+msgid "El projecte"
+msgstr "El proyecto"
+
+msgid "El projecte · La Roda"
+msgstr "El proyecto · La Roda"
+
+msgid "El servici no està disponible."
+msgstr "El servicio no está disponible."
+
+msgid "El servici s’ha actualitzat correctament."
+msgstr "El servicio se ha actualizado correctamente."
+
+msgid "El servici s’ha eliminat correctament."
+msgstr "El servicio se ha eliminado correctamente."
+
+msgid "El temps torna a circular"
+msgstr "El tiempo vuelve a circular"
+
+msgid "El teu temps"
+msgstr "Tu tiempo"
+
+msgid "El valor del temps"
+msgstr "El valor del tiempo"
+
+msgid "Eliminar"
+msgstr "Eliminar"
+
+msgid "Els teus intercanvis"
+msgstr "Tus intercambios"
+
+msgid "Els tokens ja s’han transferit a la persona que l’oferix."
+msgstr "Los tokens ya se han transferido a la persona que lo ofrece."
+
+msgid "Els tokens representen temps compartit, no diners."
+msgstr "Los tokens representan tiempo compartido, no dinero."
+
+msgid "En completar-la, els tokens es transferixen."
+msgstr "Al completarla, los tokens se transfieren."
+
+msgid "Encara no hi ha servicis actius."
+msgstr "Todavía no hay servicios activos."
+
+msgid "Encara no participes en cap intercanvi."
+msgstr "Todavía no participas en ningún intercambio."
+
+msgid "Entra amb el teu correu i contrasenya per compartir habilitats."
+msgstr "Entra con tu correo y contraseña para compartir habilidades."
+
+msgid "Entrar"
+msgstr "Entrar"
+
+msgid "Esquema visual de la pantalla PHP"
+msgstr "Esquema visual de la pantalla PHP"
+
+msgid "Este catàleg es llig de la base de dades de La Roda."
+msgstr "Este catálogo se lee de la base de datos de La Roda."
+
+msgid "Este servici és teu."
+msgstr "Este servicio es tuyo."
+
+msgid "Fins a 60 minuts: 1 token. Fins a 120 minuts: 2 tokens. Fins a 240 minuts: 3 tokens."
+msgstr "Hasta 60 minutos: 1 token. Hasta 120 minutos: 2 tokens. Hasta 240 minutos: 3 tokens."
+
+msgid "Formulari, validació, regla de cost, persistència i resposta Blade."
+msgstr "Formulario, validación, regla de coste, persistencia y respuesta Blade."
+
+msgid "Full de ruta immediat"
+msgstr "Hoja de ruta inmediata"
+
+msgid "Gestionar un intercanvi"
+msgstr "Gestionar un intercambio"
+
+msgid "Guardar canvis"
+msgstr "Guardar cambios"
+
+msgid "Ho oferix"
+msgstr "Lo ofrece"
+
+msgid "Ho sol·licita"
+msgstr "Lo solicita"
+
+msgid "Hola,"
+msgstr "Hola,"
+
+msgid "IDIOMES · 2 TOKENS"
+msgstr "IDIOMAS · 2 TOKENS"
+
+msgid "Idioma"
+msgstr "Idioma"
+
+msgid "Idiomes"
+msgstr "Idiomas"
+
+msgid "Inicia sessió per oferir o sol·licitar una habilitat."
+msgstr "Inicia sesión para ofrecer o solicitar una habilidad."
+
+msgid "Iniciar sessió"
+msgstr "Iniciar sesión"
+
+msgid "Iniciar sessió · La Roda"
+msgstr "Iniciar sesión · La Roda"
+
+msgid "Intercanvi completat"
+msgstr "Intercambio completado"
+
+msgid "Intercanvis de"
+msgstr "Intercambios de"
+
+msgid "Ja havies sol·licitat este servici."
+msgstr "Ya habías solicitado este servicio."
+
+msgid "Ja l’has sol·licitat."
+msgstr "Ya lo has solicitado."
+
+msgid "LA TEUA APORTACIÓ"
+msgstr "TU APORTACIÓN"
+
+msgid "La Roda connecta persones que volen compartir habilitats. Repara una bicicleta, practica un idioma o aprén una tècnica artesanal: intercanviem temps amb tokens, sense diners."
+msgstr "La Roda conecta personas que quieren compartir habilidades. Repara una bicicleta, practica un idioma o aprende una técnica artesanal: intercambiamos tiempo con tokens, sin dinero."
+
+msgid "La Roda · Banc del Temps"
+msgstr "La Roda · Banco del Tiempo"
+
+msgid "La Roda · Banc del Temps · Django"
+msgstr "La Roda · Banco del Tiempo · Django"
+
+msgid "La Roda · Inici del projecte Laravel"
+msgstr "La Roda · Inicio del proyecto Laravel"
+
+msgid "La Roda · reconstrucció Laravel del projecte R2"
+msgstr "La Roda · reconstrucción Laravel del proyecto R2"
+
+msgid "La Roda és una comunitat on les persones oferixen allò que saben fer i usen tokens per demanar ajuda a altres membres."
+msgstr "La Roda es una comunidad donde las personas ofrecen lo que saben hacer y usan tokens para pedir ayuda a otros miembros."
+
+msgid "La URL arriba a una vista Django, les regles de negoci treballen amb els models i la plantilla renderitza la resposta HTML."
+msgstr "La URL llega a una vista Django, las reglas de negocio trabajan con los modelos y la plantilla renderiza la respuesta HTML."
+
+msgid "La comunitat"
+msgstr "La comunidad"
+
+msgid "La miniatura només explica la continuïtat. Les funcions apareixeran quan corresponga en cada branca."
+msgstr "La miniatura solo explica la continuidad. Las funciones aparecerán cuando corresponda en cada rama."
+
+msgid "La pantalla marca el recorregut"
+msgstr "La pantalla marca el recorrido"
+
+msgid "La persona sol·licitant ja no té prou tokens."
+msgstr "La persona solicitante ya no tiene suficientes tokens."
+
+msgid "La petició queda pendent i encara no es mou cap token."
+msgstr "La petición queda pendiente y todavía no se mueve ningún token."
+
+msgid "La sol·licitud ha quedat pendent."
+msgstr "La solicitud ha quedado pendiente."
+
+msgid "La transferència de tokens ja està registrada en La Roda."
+msgstr "La transferencia de tokens ya está registrada en La Roda."
+
+msgid "Laravel retorna esta pàgina amb HTTP 200."
+msgstr "Laravel devuelve esta página con HTTP 200."
+
+msgid "Límit d’esta fita:"
+msgstr "Límite de este hito:"
+
+msgid "L’intercanvi no està pendent."
+msgstr "El intercambio no está pendiente."
+
+msgid "L’intercanvi s’ha completat correctament."
+msgstr "El intercambio se ha completado correctamente."
+
+msgid "L’oferent confirma l’intercanvi. Els tokens es transferixen i la persona sol·licitant rep un correu."
+msgstr "El oferente confirma el intercambio. Los tokens se transfieren y la persona solicitante recibe un correo."
+
+msgid "Manteniment"
+msgstr "Mantenimiento"
+
+msgid "Marcar completat"
+msgstr "Marcar completado"
+
+msgid "Migracions, models i dades inicials"
+msgstr "Migraciones, modelos y datos iniciales"
+
+msgid "Navegació principal"
+msgstr "Navegación principal"
+
+msgid "No comencem un producte nou: reconstruïm, peça a peça, la pantalla funcional que ja teníem en PHP base."
+msgstr "No empezamos un producto nuevo: reconstruimos, pieza a pieza, la pantalla funcional que ya teníamos en PHP base."
+
+msgid "No funcional"
+msgstr "No funcional"
+
+msgid "No pots eliminar un servici que ja té intercanvis."
+msgstr "No puedes eliminar un servicio que ya tiene intercambios."
+
+msgid "No pots sol·licitar el teu propi servici."
+msgstr "No puedes solicitar tu propio servicio."
+
+msgid "No tens prou tokens per a este servici."
+msgstr "No tienes suficientes tokens para este servicio."
+
+msgid "No tens prou tokens."
+msgstr "No tienes suficientes tokens."
+
+msgid "Nom rebut:"
+msgstr "Nombre recibido:"
+
+msgid "Només qui oferix el servici pot completar-lo."
+msgstr "Solo quien ofrece el servicio puede completarlo."
+
+msgid "Obrir la versió PHP en el port 8085"
+msgstr "Abrir la versión PHP en el puerto 8085"
+
+msgid "Oferir un servici"
+msgstr "Ofrecer un servicio"
+
+msgid "Oferir una habilitat"
+msgstr "Ofrecer una habilidad"
+
+msgid "Oferix"
+msgstr "Ofrece"
+
+msgid "Oferix Biel · 60 min"
+msgstr "Ofrece Biel · 60 min"
+
+msgid "Oferix Clara · 90 min"
+msgstr "Ofrece Clara · 90 min"
+
+msgid "Oferix allò que saps fer"
+msgstr "Ofrece lo que sabes hacer"
+
+msgid "Oferixes una habilitat."
+msgstr "Ofreces una habilidad."
+
+msgid "Origen R2:"
+msgstr "Origen R2:"
+
+msgid "PROJECTE DOCENT · PHP"
+msgstr "PROYECTO DOCENTE · PHP"
+
+msgid "PUT substituïx tots els camps editables del recurs i torna a calcular el cost segons la duració."
+msgstr "PUT sustituye todos los campos editables del recurso y vuelve a calcular el coste según la duración."
+
+msgid "Partim de la versió PHP de l’R2 i migrem només dos casos d’ús acotats."
+msgstr "Partimos de la versión PHP de R2 y migramos solo dos casos de uso acotados."
+
+msgid "Pendent · Marcar completat"
+msgstr "Pendiente · Marcar completado"
+
+msgid "Petició"
+msgstr "Petición"
+
+msgid "Petició → resposta"
+msgstr "Petición → respuesta"
+
+msgid "Petició:"
+msgstr "Petición:"
+
+msgid "Posa a punt el teu portàtil"
+msgstr "Pon a punto tu portátil"
+
+msgid "Presentació de La Roda"
+msgstr "Presentación de La Roda"
+
+msgid "Presentació de La Roda, el banc del temps que es reconstruirà amb Laravel durant el Repte 3."
+msgstr "Presentación de La Roda, el banco del tiempo que se reconstruirá con Laravel durante el Reto 3."
+
+msgid "Provar com&nbsp;"
+msgstr "Probar como&nbsp;"
+
+msgid "Publica un servici amb descripció, categoria i duració."
+msgstr "Publica un servicio con descripción, categoría y duración."
+
+msgid "Publicació completa d’un servici"
+msgstr "Publicación completa de un servicio"
+
+msgid "Publicar un servici"
+msgstr "Publicar un servicio"
+
+msgid "Què compartix la comunitat?"
+msgstr "¿Qué comparte la comunidad?"
+
+msgid "Què pots compartir?"
+msgstr "¿Qué puedes compartir?"
+
+msgid "Què reconstruirem en R3?"
+msgstr "¿Qué reconstruiremos en R3?"
+
+msgid "R2 → R3 · El mateix projecte"
+msgstr "R2 → R3 · El mismo proyecto"
+
+msgid "R3M1 presenta el producte i el recorregut HTTP. Encara no simula catàlegs, formularis, BBDD ni autenticació."
+msgstr "R3M1 presenta el producto y el recorrido HTTP. Todavía no simula catálogos, formularios, BBDD ni autenticación."
+
+msgid "R3M1 · Laravel arrancat"
+msgstr "R3M1 · Laravel iniciado"
+
+msgid "R3M2 · Dades i relacions"
+msgstr "R3M2 · Datos y relaciones"
+
+msgid "R3M3 · Publicar un servici"
+msgstr "R3M3 · Publicar un servicio"
+
+msgid "R3M4 · Canvi d’estat"
+msgstr "R3M4 · Cambio de estado"
+
+msgid "R3M4 · Cicle de l’intercanvi"
+msgstr "R3M4 · Ciclo del intercambio"
+
+msgid "R3M5 · Autenticació real"
+msgstr "R3M5 · Autenticación real"
+
+msgid "Recorda la sessió en este navegador"
+msgstr "Recuerda la sesión en este navegador"
+
+msgid "Recorda’m"
+msgstr "Recuérdame"
+
+msgid "Recorregut d'una petició Laravel"
+msgstr "Recorrido de una petición Laravel"
+
+msgid "Recorregut · La Roda"
+msgstr "Recorrido · La Roda"
+
+msgid "Reparacions"
+msgstr "Reparaciones"
+
+msgid "Resposta generada"
+msgstr "Respuesta generada"
+
+msgid "Resposta:"
+msgstr "Respuesta:"
+
+msgid "Revisa el formulari:"
+msgstr "Revisa el formulario:"
+
+msgid "Ruta"
+msgstr "Ruta"
+
+msgid "Ruta:"
+msgstr "Ruta:"
+
+msgid "SEGUIMENT"
+msgstr "SEGUIMIENTO"
+
+msgid "Saldo d’Aina"
+msgstr "Saldo de Aina"
+
+msgid "Seguiment"
+msgstr "Seguimiento"
+
+msgid "Selector «Provar com»"
+msgstr "Selector «Probar como»"
+
+msgid "Servei:"
+msgstr "Servicio:"
+
+msgid "Servici completat i tokens transferits."
+msgstr "Servicio completado y tokens transferidos."
+
+msgid "Servicis actius"
+msgstr "Servicios activos"
+
+msgid "Servicis disponibles"
+msgstr "Servicios disponibles"
+
+msgid "Sol·licita una habilitat"
+msgstr "Solicita una habilidad"
+
+msgid "Sol·licitar servici"
+msgstr "Solicitar servicio"
+
+msgid "Sol·licitud creada. Els tokens es transferiran en completar el servici."
+msgstr "Solicitud creada. Los tokens se transferirán al completar el servicio."
+
+msgid "Sol·licitud, finalització i transferència segura de tokens."
+msgstr "Solicitud, finalización y transferencia segura de tokens."
+
+msgid "S’ha completat l’intercanvi del servici"
+msgstr "Se ha completado el intercambio del servicio"
+
+msgid "S’ha completat l’intercanvi del servici «%(titol)s»."
+msgstr "Se ha completado el intercambio del servicio «%(titol)s»."
+
+msgid "TECNOLOGIA · 1 TOKEN"
+msgstr "TECNOLOGÍA · 1 TOKEN"
+
+msgid "Tancar sessió"
+msgstr "Cerrar sesión"
+
+msgid "Tecnologia"
+msgstr "Tecnología"
+
+msgid "Tornar al catàleg"
+msgstr "Volver al catálogo"
+
+msgid "Títol · Descripció · Categoria"
+msgstr "Título · Descripción · Categoría"
+
+msgid "URL i dades"
+msgstr "URL y datos"
+
+msgid "URLconf → vista → formulari / servici → ORM → plantilla."
+msgstr "URLconf → vista → formulario / servicio → ORM → plantilla."
+
+msgid "Un banc del temps per al barri"
+msgstr "Un banco del tiempo para el barrio"
+
+msgid "Una altra persona la sol·licita."
+msgstr "Otra persona la solicita."
+
+msgid "Una base preparada per créixer"
+msgstr "Una base preparada para crecer"
+
+msgid "Una economia de temps"
+msgstr "Una economía de tiempo"
+
+msgid "Usa un dels comptes demo reproduïbles del seeder."
+msgstr "Usa una de las cuentas demo reproducibles del seeder."
+
+msgid "Veure d’on venim"
+msgstr "Ver de dónde venimos"
+
+msgid "Veure el recorregut tècnic"
+msgstr "Ver el recorrido técnico"
+
+msgid "Veure l’evidència tècnica del recorregut HTTP"
+msgstr "Ver la evidencia técnica del recorrido HTTP"
+
+msgid "Vista:"
+msgstr "Vista:"
+
+msgid "associa l'URL al controlador."
+msgstr "asocia la URL al controlador."
+
+msgid "completat"
+msgstr "completado"
+
+msgid "coordina el cas"
+msgstr "coordina el caso"
+
+msgid "decidix el controlador"
+msgstr "decide el controlador"
+
+msgid "el navegador envia"
+msgstr "el navegador envía"
+
+msgid "fa rodar la comunitat."
+msgstr "hace rodar la comunidad."
+
+msgid "genera l’HTML"
+msgstr "genera el HTML"
+
+msgid "habilitats"
+msgstr "habilidades"
+
+msgid "multipliquem habilitats."
+msgstr "multiplicamos habilidades."
+
+msgid "pendent"
+msgstr "pendiente"
+
+msgid "prepara les dades sense consultar cap base de dades."
+msgstr "prepara los datos sin consultar ninguna base de datos."
+
+msgid "regles i persistència"
+msgstr "reglas y persistencia"
+
+msgid "tokens disponibles."
+msgstr "tokens disponibles."
+
+msgid "té"
+msgstr "tiene"
+
+msgid "valida el paràmetre i coordina la resposta."
+msgstr "valida el parámetro y coordina la respuesta."
+
+msgid "· Inici de la reconstrucció Laravel del Repte 3"
+msgstr "· Inicio de la reconstrucción Laravel del Reto 3"
+
+msgid "La petició no és vàlida."
+msgstr "La petición no es válida."
+
+msgid "No tens permís per accedir a esta pàgina."
+msgstr "No tienes permiso para acceder a esta página."
+
+msgid "No hem trobat esta pàgina."
+msgstr "No hemos encontrado esta página."
+
+msgid "S’ha produït un error. Torna a provar-ho més tard."
+msgstr "Se ha producido un error. Vuelve a intentarlo más tarde."
+

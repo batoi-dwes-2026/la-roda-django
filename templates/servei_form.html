@@ -1,6 +1,7 @@
 {% extends 'base.html' %}
-{% block title %}{% if editant %}Editar servici{% else %}{{ textos.publicar }}{% endif %} · La Roda{% endblock %}
-{% block content %}<section class="seccio seccio-formulari"><div><p class="etiqueta">{{ textos.aportacio }}</p><h1>{% if editant %}Editar servici{% else %}{{ textos.encapcalament }}{% endif %}</h1><p>{{ textos.ajuda }}</p>
-{% if not editant %}<p><a href="?lang=ca" lang="ca">Valencià</a> · <a href="?lang=es" lang="es">Castellano</a></p>{% endif %}</div>
+{% load i18n %}
+{% block title %}{% if editant %}{% translate "Editar servici" %}{% else %}{{ textos.publicar }}{% endif %} · La Roda{% endblock %}
+{% block content %}<section class="seccio seccio-formulari"><div><p class="etiqueta">{{ textos.aportacio }}</p><h1>{% if editant %}{% translate "Editar servici" %}{% else %}{{ textos.encapcalament }}{% endif %}</h1><p>{{ textos.ajuda }}</p>
+</div>
 <form method="post" class="formulari">{% csrf_token %}{% for field in form %}<label for="{{ field.id_for_label }}">{{ field.label }}</label>{{ field }}{% endfor %}
-<button class="boto">{% if editant %}Guardar canvis{% else %}{{ textos.publicar }}{% endif %}</button></form></section>{% endblock %}
+<button class="boto">{% if editant %}{% translate "Guardar canvis" %}{% else %}{{ textos.publicar }}{% endif %}</button></form></section>{% endblock %}

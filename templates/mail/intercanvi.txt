@@ -1,5 +1,5 @@
-S’ha completat l’intercanvi del servici «{{ titol }}».
+{% load i18n %}{% blocktranslate %}S’ha completat l’intercanvi del servici «{{ titol }}».{% endblocktranslate %}
 
-Els tokens ja s’han transferit a la persona que l’oferix.
+{% translate "Els tokens ja s’han transferit a la persona que l’oferix." %}
 
-La Roda · Banc del Temps
+{% translate "La Roda · Banc del Temps" %}

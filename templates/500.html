@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}500 · La Roda{% endblock %}
+{% block content %}<section class="seccio"><h1>500</h1><p>{% translate "S’ha produït un error. Torna a provar-ho més tard." %}</p><a href="{% url 'cataleg' %}">{% translate "Tornar al catàleg" %}</a></section>{% endblock %}

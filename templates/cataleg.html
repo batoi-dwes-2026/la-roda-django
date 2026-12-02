@@ -1,25 +1,26 @@
 {% extends 'base.html' %}
-{% block title %}Catàleg · La Roda{% endblock %}
+{% load i18n %}
+{% block title %}{% translate "Catàleg · La Roda" %}{% endblock %}
 {% block content %}
-<section class="hero"><p class="etiqueta">Comunitat</p><h1>Compartim temps,<br><em>multipliquem habilitats.</em></h1>
-<p>Este catàleg es llig de la base de dades de La Roda.</p>
-{% if user.is_authenticated %}<p><strong>{{ user.name }}</strong> té {{ user.saldo_tokens }} tokens disponibles.</p><a class="boto" href="{% url 'serveis_nou' %}">Oferir una habilitat</a>
-{% else %}<p>Inicia sessió per oferir o sol·licitar una habilitat.</p><a class="boto" href="{% url 'login' %}">Iniciar sessió</a>{% endif %}</section>
-<section class="seccio" aria-labelledby="cataleg"><div class="titol-seccio"><div><p class="etiqueta">Servicis actius</p><h2 id="cataleg">Què compartix la comunitat?</h2></div><p>{{ serveis|length }} habilitats</p></div>
+<section class="hero"><p class="etiqueta">{% translate "Comunitat" %}</p><h1>{% translate "Compartim temps," %}<br><em>{% translate "multipliquem habilitats." %}</em></h1>
+<p>{% translate "Este catàleg es llig de la base de dades de La Roda." %}</p>
+{% if user.is_authenticated %}<p><strong>{{ user.name }}</strong> {% translate "té" %} {{ user.saldo_tokens }} {% translate "tokens disponibles." %}</p><a class="boto" href="{% url 'serveis_nou' %}">{% translate "Oferir una habilitat" %}</a>
+{% else %}<p>{% translate "Inicia sessió per oferir o sol·licitar una habilitat." %}</p><a class="boto" href="{% url 'login' %}">{% translate "Iniciar sessió" %}</a>{% endif %}</section>
+<section class="seccio" aria-labelledby="cataleg"><div class="titol-seccio"><div><p class="etiqueta">{% translate "Servicis actius" %}</p><h2 id="cataleg">{% translate "Què compartix la comunitat?" %}</h2></div><p>{{ serveis|length }} {% translate "habilitats" %}</p></div>
 <div class="graella-serveis">
 {% for servei in serveis %}<article class="targeta-servei">
-<div class="targeta-cap"><span class="categoria">{{ servei.get_categoria_display }}</span><span class="preu">{{ servei.cost_tokens }} token{{ servei.cost_tokens|pluralize }}</span></div>
-<h3>{{ servei.titol }}</h3><p>{{ servei.descripcio }}</p><dl><div><dt>Oferix</dt><dd>{{ servei.oferent.name }}</dd></div><div><dt>Duració</dt><dd>{{ servei.duracio_minuts }} min</dd></div></dl>
+<div class="targeta-cap"><span class="categoria">{% translate servei.get_categoria_display %}</span><span class="preu">{{ servei.cost_tokens }} token{{ servei.cost_tokens|pluralize }}</span></div>
+<h3>{{ servei.titol }}</h3><p>{{ servei.descripcio }}</p><dl><div><dt>{% translate "Oferix" %}</dt><dd>{{ servei.oferent.name }}</dd></div><div><dt>{% translate "Duració" %}</dt><dd>{{ servei.duracio_minuts }} min</dd></div></dl>
 {% if user.is_authenticated %}{% if servei.oferent_id == user.pk %}
-<p class="estat-targeta">Este servici és teu.</p><div class="accions-targeta"><a class="boto boto-secundari" href="{% url 'serveis_editar' servei.pk %}">Editar</a>
-<form method="post" action="{% url 'serveis_eliminar' servei.pk %}">{% csrf_token %}<button class="boto boto-perill">Eliminar</button></form></div>
-{% elif servei.demanat %}<p class="estat-targeta">Ja l’has sol·licitat.</p>
-{% elif user.saldo_tokens < servei.cost_tokens %}<p class="estat-targeta">No tens prou tokens.</p>
-{% else %}<form method="post" action="{% url 'intercanvis_nou' servei.pk %}">{% csrf_token %}<button class="boto">Sol·licitar servici</button></form>{% endif %}{% endif %}
-</article>{% empty %}<p class="buit">Encara no hi ha servicis actius.</p>{% endfor %}</div></section>
-{% if user.is_authenticated %}<section class="seccio" aria-labelledby="intercanvis"><div class="titol-seccio"><div><p class="etiqueta">Seguiment</p><h2 id="intercanvis">Intercanvis de {{ user.name }}</h2></div></div>
-<div class="llista-intercanvis">{% for intercanvi in intercanvis %}<article><div><span class="estat">{{ intercanvi.estat }}</span><h3>{{ intercanvi.servei.titol }}</h3>
-<p>{% if intercanvi.servei.oferent_id == user.pk %}Ho sol·licita {{ intercanvi.sollicitant.name }}{% else %}Ho oferix {{ intercanvi.servei.oferent.name }}{% endif %} · {{ intercanvi.servei.cost_tokens }} tokens</p></div>
-{% if intercanvi.estat == 'pendent' and intercanvi.servei.oferent_id == user.pk %}<form method="post" action="{% url 'intercanvis_completar' intercanvi.pk %}">{% csrf_token %}<button class="boto">Marcar completat</button></form>{% endif %}</article>
-{% empty %}<p class="buit">Encara no participes en cap intercanvi.</p>{% endfor %}</div></section>{% endif %}
+<p class="estat-targeta">{% translate "Este servici és teu." %}</p><div class="accions-targeta"><a class="boto boto-secundari" href="{% url 'serveis_editar' servei.pk %}">{% translate "Editar" %}</a>
+<form method="post" action="{% url 'serveis_eliminar' servei.pk %}">{% csrf_token %}<button class="boto boto-perill">{% translate "Eliminar" %}</button></form></div>
+{% elif servei.demanat %}<p class="estat-targeta">{% translate "Ja l’has sol·licitat." %}</p>
+{% elif user.saldo_tokens < servei.cost_tokens %}<p class="estat-targeta">{% translate "No tens prou tokens." %}</p>
+{% else %}<form method="post" action="{% url 'intercanvis_nou' servei.pk %}">{% csrf_token %}<button class="boto">{% translate "Sol·licitar servici" %}</button></form>{% endif %}{% endif %}
+</article>{% empty %}<p class="buit">{% translate "Encara no hi ha servicis actius." %}</p>{% endfor %}</div></section>
+{% if user.is_authenticated %}<section class="seccio" aria-labelledby="intercanvis"><div class="titol-seccio"><div><p class="etiqueta">{% translate "Seguiment" %}</p><h2 id="intercanvis">{% translate "Intercanvis de" %} {{ user.name }}</h2></div></div>
+<div class="llista-intercanvis">{% for intercanvi in intercanvis %}<article><div><span class="estat">{% translate intercanvi.estat %}</span><h3>{{ intercanvi.servei.titol }}</h3>
+<p>{% if intercanvi.servei.oferent_id == user.pk %}{% translate "Ho sol·licita" %} {{ intercanvi.sollicitant.name }}{% else %}{% translate "Ho oferix" %} {{ intercanvi.servei.oferent.name }}{% endif %} · {{ intercanvi.servei.cost_tokens }} tokens</p></div>
+{% if intercanvi.estat == 'pendent' and intercanvi.servei.oferent_id == user.pk %}<form method="post" action="{% url 'intercanvis_completar' intercanvi.pk %}">{% csrf_token %}<button class="boto">{% translate "Marcar completat" %}</button></form>{% endif %}</article>
+{% empty %}<p class="buit">{% translate "Encara no participes en cap intercanvi." %}</p>{% endfor %}</div></section>{% endif %}
 {% endblock %}

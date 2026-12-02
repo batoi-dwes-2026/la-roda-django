@@ -1,20 +1,25 @@
-{% load static %}<!doctype html>
-<html lang="{{ idioma|default:'ca' }}">
+{% load i18n %}{% get_current_language as LANGUAGE_CODE %}{% load static %}<!doctype html>
+<html lang="{{ LANGUAGE_CODE }}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% block title %}La Roda · Banc del Temps{% endblock %}</title>
+<title>{% block title %}{% translate "La Roda · Banc del Temps" %}{% endblock %}</title>
 <link rel="stylesheet" href="{% static 'styles.css' %}"></head>
 <body>
 <header class="capcalera">
-  <a class="marca" href="{% url 'cataleg' %}"><span aria-hidden="true">↻</span><span><strong>La Roda</strong><small>Banc del Temps</small></span></a>
-  <nav><a href="{% url 'cataleg' %}">Catàleg</a><a href="{% url 'projecte' %}">El projecte</a>
-  {% if user.is_authenticated %}<a href="{% url 'serveis_nou' %}">Oferir un servici</a>
-  <form method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="enllac-boto">Tancar sessió</button></form>
-  {% else %}<a href="{% url 'login' %}">Iniciar sessió</a>{% endif %}</nav>
+  <a class="marca" href="{% url 'cataleg' %}"><span aria-hidden="true">↻</span><span><strong>La Roda</strong><small>{% translate "Banc del Temps" %}</small></span></a>
+  <nav><a href="{% url 'cataleg' %}">{% translate "Catàleg" %}</a><a href="{% url 'projecte' %}">{% translate "El projecte" %}</a>
+  {% if user.is_authenticated %}<a href="{% url 'serveis_nou' %}">{% translate "Oferir un servici" %}</a>
+  <form method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="enllac-boto">{% translate "Tancar sessió" %}</button></form>
+  {% else %}<a href="{% url 'login' %}">{% translate "Iniciar sessió" %}</a>{% endif %}<form method="get" class="selector-idioma">
+  {% for clau, valor in request.GET.items %}{% if clau != 'lang' %}<input type="hidden" name="{{ clau }}" value="{{ valor }}">{% endif %}{% endfor %}
+  <label for="idioma">{% translate "Idioma" %}</label>
+  <select id="idioma" name="lang"><option value="ca" lang="ca" {% if LANGUAGE_CODE == 'ca' %}selected{% endif %}>Valencià</option><option value="es" lang="es" {% if LANGUAGE_CODE == 'es' %}selected{% endif %}>Castellano</option></select>
+  <button type="submit">{% translate "Canviar idioma" %}</button>
+  </form></nav>
 </header>
 <main>
 {% for message in messages %}<p role="{% if message.tags == 'error' %}alert{% else %}status{% endif %}" class="missatge {% if message.tags == 'error' %}missatge-error{% else %}missatge-correcte{% endif %}">{{ message }}</p>{% endfor %}
-{% if form.errors %}<div class="missatge missatge-error" role="alert"><strong>{{ textos.revisa|default:'Revisa el formulari:' }}</strong>
+{% if form.errors %}<div class="missatge missatge-error" role="alert"><strong>{% translate "Revisa el formulari:" %}</strong>
 <ul>{% for field in form %}{% for error in field.errors %}<li>{{ error }}</li>{% endfor %}{% endfor %}{% for error in form.non_field_errors %}<li>{{ error }}</li>{% endfor %}</ul></div>{% endif %}
 {% block content %}{% endblock %}
-</main><footer><p>La Roda · Banc del Temps · Django</p></footer>
+</main><footer><p>{% translate "La Roda · Banc del Temps · Django" %}</p></footer>
 </body></html>

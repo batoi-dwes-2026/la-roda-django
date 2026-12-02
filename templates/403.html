@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}403 · La Roda{% endblock %}
+{% block content %}<section class="seccio"><h1>403</h1><p>{% translate "No tens permís per accedir a esta pàgina." %}</p><a href="{% url 'cataleg' %}">{% translate "Tornar al catàleg" %}</a></section>{% endblock %}
