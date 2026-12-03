@@ -3,6 +3,8 @@ from django.urls import path
 
 from banc import views
 
+# Mapa URL → vista. name permet generar enllaços amb {% url %} i redirect().
+# <int:pk> captura l’identificador i el passa a la vista com a enter.
 urlpatterns = [
     path("", views.cataleg, name="cataleg"),
     path("login", views.IniciarSessio.as_view(), name="login"),

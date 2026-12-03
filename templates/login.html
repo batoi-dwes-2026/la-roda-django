@@ -1,6 +1,7 @@
 {% extends 'base.html' %}
 {% load i18n %}
 {% block title %}{% translate "Iniciar sessió · La Roda" %}{% endblock %}
+{# LoginView valida les credencials amb LoginForm; la plantilla només presenta els camps. #}
 {% block content %}<section class="seccio seccio-formulari"><div><p class="etiqueta">{% translate "La comunitat" %}</p><h1>{% translate "Iniciar sessió" %}</h1><p>{% translate "Entra amb el teu correu i contrasenya per compartir habilitats." %}</p></div>
 <form method="post" class="formulari">{% csrf_token %}<input type="hidden" name="next" value="{{ next }}">
 {% for field in form %}{% if field.name == 'remember' %}<label class="camp-casella">{{ field }} {{ field.label }}</label>{% else %}<label for="{{ field.id_for_label }}">{{ field.label }}</label>{{ field }}{% endif %}{% endfor %}<button class="boto">{% translate "Iniciar sessió" %}</button></form></section>{% endblock %}

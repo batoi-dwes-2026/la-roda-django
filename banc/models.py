@@ -5,6 +5,7 @@ from django.db import models
 
 
 class UserManager(BaseUserManager):
+    """Crea comptes amb correu en lloc de nom d’usuari i guarda contrasenyes amb hash."""
     use_in_migrations = True
 
     def create_user(self, email, password=None, **extra_fields):
@@ -24,6 +25,7 @@ class UserManager(BaseUserManager):
 
 
 class User(AbstractUser):
+    """Membre amb correu únic i saldo inicial de tres tokens."""
     username = None
     name = models.CharField(max_length=100)
     email = models.EmailField(unique=True)
@@ -37,6 +39,7 @@ class User(AbstractUser):
 
 
 class Servei(models.Model):
+    """Oferta d’un membre; cada instància correspon a una fila de la base de dades."""
     CATEGORIES = [
         ("reparacions", "Reparacions"), ("idiomes", "Idiomes"),
         ("artesania", "Artesania"), ("tecnologia", "Tecnologia"), ("benestar", "Benestar"),
@@ -60,6 +63,7 @@ class Servei(models.Model):
 
 
 class Intercanvi(models.Model):
+    """Sol·licitud d’un servici; PROTECT impedix esborrar els registres referenciats."""
     servei = models.ForeignKey(Servei, on_delete=models.PROTECT, related_name="intercanvis")
     sollicitant = models.ForeignKey(User, on_delete=models.PROTECT, related_name="intercanvis")
     estat = models.CharField(max_length=20, choices=[("pendent", "Pendent"), ("completat", "Completat")], default="pendent")

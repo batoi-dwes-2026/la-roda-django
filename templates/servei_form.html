@@ -1,6 +1,7 @@
 {% extends 'base.html' %}
 {% load i18n %}
 {% block title %}{% if editant %}{% translate "Editar servici" %}{% else %}{{ textos.publicar }}{% endif %} · La Roda{% endblock %}
+{# El mateix formulari servix per crear i editar gràcies a instance en ServeiForm. Django renderitza cada camp amb les dades rebudes; base.html mostra els errors de validació. #}
 {% block content %}<section class="seccio seccio-formulari"><div><p class="etiqueta">{{ textos.aportacio }}</p><h1>{% if editant %}{% translate "Editar servici" %}{% else %}{{ textos.encapcalament }}{% endif %}</h1><p>{{ textos.ajuda }}</p>
 </div>
 <form method="post" class="formulari">{% csrf_token %}{% for field in form %}<label for="{{ field.id_for_label }}">{{ field.label }}</label>{{ field }}{% endfor %}

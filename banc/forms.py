@@ -45,6 +45,7 @@ TEXTOS = {
 
 
 class LoginForm(AuthenticationForm):
+    """Reutilitza l’autenticació de Django amb correu i opció de recordar la sessió."""
     username = forms.EmailField(label=_("Correu"), widget=forms.EmailInput(attrs={"autocomplete": "email"}))
     password = forms.CharField(label=_("Contrasenya"), strip=False, widget=forms.PasswordInput(attrs={"autocomplete": "current-password"}))
     remember = forms.BooleanField(label=_("Recorda’m"), required=False)
@@ -52,6 +53,7 @@ class LoginForm(AuthenticationForm):
 
 
 class ServeiForm(forms.ModelForm):
+    """Valida camps del model; exclou oferent i cost perquè els decidix el servidor."""
     titol = forms.CharField(max_length=80)
     descripcio = forms.CharField(min_length=20, max_length=500, widget=forms.Textarea)
     duracio_minuts = forms.IntegerField(min_value=15, max_value=240, initial=60, widget=forms.NumberInput(attrs={"step": 15}))
@@ -77,6 +79,7 @@ class ServeiForm(forms.ModelForm):
         )
 
     def clean_duracio_minuts(self):
+        """Afig la regla de blocs de quinze minuts a les comprovacions del camp."""
         duracio = self.cleaned_data["duracio_minuts"]
         if duracio % 15:
             raise forms.ValidationError(self.textos["duracio_multiple"])

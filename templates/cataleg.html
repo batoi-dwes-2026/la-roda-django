@@ -1,6 +1,7 @@
 {% extends 'base.html' %}
 {% load i18n %}
 {% block title %}{% translate "Catàleg · La Roda" %}{% endblock %}
+{# La vista Python proporciona servicis i intercanvis. La plantilla recorre estes dades i mostra les accions disponibles; els permisos també es comproven al servidor. #}
 {% block content %}
 <section class="hero"><p class="etiqueta">{% translate "Comunitat" %}</p><h1>{% translate "Compartim temps," %}<br><em>{% translate "multipliquem habilitats." %}</em></h1>
 <p>{% translate "Este catàleg es llig de la base de dades de La Roda." %}</p>

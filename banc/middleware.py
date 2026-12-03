@@ -3,6 +3,7 @@ from django.utils import translation
 
 
 class SeleccionaIdioma:
+    """Envolta la resposta amb l’idioma triat i conserva la preferència en sessió i cookie."""
     def __init__(self, get_response):
         self.get_response = get_response
 
